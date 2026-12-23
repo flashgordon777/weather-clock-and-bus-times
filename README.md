@@ -93,6 +93,11 @@ Notes for other areas:
 - Weather needs no API key: Open-Meteo is free. Keep the
   `timezone=Europe%2FLondon` part, or change it to your timezone.
 
+## Support
+
+If this clock helped you, you can buy us a coffee:
+https://buymeacoffee.com/bestofbritish
+
 ## Licence
 
 Personal project, shared for interest. No warranty — check the code
